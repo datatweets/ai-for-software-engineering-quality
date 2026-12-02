@@ -1,0 +1,3 @@
+[submodule "mobilitypay-api"]
+	path = mobilitypay-api
+	url = https://github.com/datatweets/mobilitypay-api.git

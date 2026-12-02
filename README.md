@@ -8,6 +8,7 @@
 ![Duration](https://img.shields.io/badge/duration-4%20hours-148F8A)
 ![Tools](https://img.shields.io/badge/tools-Cursor%20%7C%20Claude%20Code-D9821E)
 ![Materials](https://img.shields.io/badge/materials-6%20PDFs-5B6B7A)
+![Practice repo](https://img.shields.io/badge/practice%20repo-mobilitypay--api-1F2933)
 
 </div>
 
@@ -20,6 +21,15 @@ This is a practical, four-hour workshop for working software engineers. You spen
 The goal is not to type less. The goal is to deliver correct, tested code faster, and to know when not to trust the AI.
 
 **Cursor** is the main tool. **Claude Code** is an optional second tool for independent reviews. Every exercise works in Cursor alone.
+
+## Repositories
+
+| Repository | What it holds |
+|---|---|
+| **This repository** | The participant materials as PDFs (see [Materials](#materials)) |
+| [**datatweets/mobilitypay-api**](https://github.com/datatweets/mobilitypay-api) | The practice code you work on all day: a synthetic Node.js payments API with save-point tags, 12 AI skills, playbooks, spec templates and a quality gate |
+
+The [`mobilitypay-api/`](mobilitypay-api) folder here is a link to the practice repository. Clone the practice repository directly, as shown below, so you get all of its save points.
 
 ## What you will be able to do
 
@@ -48,7 +58,14 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 
 1. Work through the **[Pre-Session Checklist](materials/00_Pre-Session_Checklist.pdf)**. It takes about 10 minutes.
 2. Install **Cursor**, **Git** and **Node.js 20 or newer**. Claude Code is optional.
-3. Clone the practice repository (your facilitator sends the link separately) and run `npm install` and then `npm test`. You should see **25 passing tests**.
+3. Clone the [practice repository](https://github.com/datatweets/mobilitypay-api) and run the tests. You should see **25 passing tests**.
+
+   ```bash
+   git clone https://github.com/datatweets/mobilitypay-api.git mobilitypay-api
+   cd mobilitypay-api
+   npm install
+   npm test
+   ```
 4. Skim the first section of the **[Participant Workbook](materials/01_Participant_Workbook.pdf)** ("Start here").
 
 > [!IMPORTANT]
@@ -70,7 +87,7 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 
 ## Save points
 
-The practice repository uses git tags as shared save points. Everyone returns to the same code at key moments, so the bug, the refactor and the security findings look the same for every participant. If you fall behind, move to the next save point and carry on.
+The [practice repository](https://github.com/datatweets/mobilitypay-api) uses git tags as shared save points. Everyone returns to the same code at key moments, so the bug, the refactor and the security findings look the same for every participant. If you fall behind, move to the next save point and carry on.
 
 | Tag | State | Tests | Used in |
 |---|---|:-:|---|
@@ -96,7 +113,7 @@ git diff <tag-a> <tag-b>          # compare two save points
 
 ## After the workshop
 
-The practice repository also works as a **starter kit**. Its rules files (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/`), 12 slash-command skills, spec templates, pull-request template and quality gate (`npm run gate`) can be copied into your own projects. Start with the working agreement and Playbook 1 in the **[Playbooks](materials/04_Playbooks.pdf)**.
+The [practice repository](https://github.com/datatweets/mobilitypay-api) also works as a **starter kit**. Its rules files (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules/`), 12 slash-command skills, spec templates, pull-request template and quality gate (`npm run gate`) can be copied into your own projects. Start with the working agreement and Playbook 1 in the **[Playbooks](materials/04_Playbooks.pdf)**.
 
 ## A note on versions
 
