@@ -48,9 +48,9 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 | # | Document | What it contains | When to use it |
 |:-:|---|---|---|
 | 00 | [**Pre-Session Checklist**](materials/00_Pre-Session_Checklist.pdf) | Tool setup, a clone-and-test smoke check, and what to send the organiser | **Before the workshop** (about 10 minutes) |
-| 01 | [**Participant Workbook**](materials/01_Participant_Workbook.pdf) | Eight modules with goals, timed tasks, checklists and check-ins, plus a quick-reference card | **During the workshop**: your main guide |
+| 01 | [**Participant Workbook**](materials/01_Participant_Workbook.pdf) | Eight modules with goals, the Cursor mode for each task, business impact, timed tasks, checklists and check-ins, plus a quick-reference card | **During the workshop**: your main guide |
 | 02 | [**Cursor & Claude Code Walkthrough**](materials/02_Cursor_and_Claude_Code_Walkthrough.pdf) | Annotated screenshots of every key step, so you know what to expect on screen | During the workshop, next to the workbook |
-| 03 | [**Prompt Template Pack**](materials/03_Prompt_Template_Pack.pdf) | 12 tested prompt templates for everyday engineering tasks, each with a "check after" step | Module 8 and your daily work |
+| 03 | [**Prompt Template Pack**](materials/03_Prompt_Template_Pack.pdf) | 12 tested prompt templates for everyday engineering tasks, each with its Cursor mode, why it is worded that way, and a "check after" step | Module 8 and your daily work |
 | 04 | [**Playbooks**](materials/04_Playbooks.pdf) | A working agreement, seven step-by-step guides and a 13-item verification checklist | **After the workshop**, to apply the method to your own projects |
 | 05 | [**Fallback Diffs**](materials/05_Fallback_Diffs.pdf) | Every reference change between save points, with review questions | If you cannot run code, fall behind, or want to compare your solution |
 
