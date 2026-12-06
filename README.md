@@ -7,7 +7,7 @@
 ![Format](https://img.shields.io/badge/format-live%20online%20workshop-0F2A43)
 ![Duration](https://img.shields.io/badge/duration-4%20hours-148F8A)
 ![Tools](https://img.shields.io/badge/tools-Cursor%20%7C%20Claude%20Code-D9821E)
-![Materials](https://img.shields.io/badge/materials-6%20PDFs-5B6B7A)
+![Materials](https://img.shields.io/badge/materials-7%20PDFs-5B6B7A)
 ![Practice repo](https://img.shields.io/badge/practice%20repo-mobilitypay--api-1F2933)
 
 </div>
@@ -53,6 +53,7 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 | 03 | [**Prompt Template Pack**](materials/03_Prompt_Template_Pack.pdf) | 12 tested prompt templates for everyday engineering tasks, each with its Cursor mode, why it is worded that way, and a "check after" step | Module 8 and your daily work |
 | 04 | [**Playbooks**](materials/04_Playbooks.pdf) | A working agreement, seven step-by-step guides and a 13-item verification checklist | **After the workshop**, to apply the method to your own projects |
 | 05 | [**Fallback Diffs**](materials/05_Fallback_Diffs.pdf) | Every reference change between save points, with review questions | If you cannot run code, fall behind, or want to compare your solution |
+| 06 | [**Bonus Module 9: AI in the Pipeline**](materials/06_Bonus_Module_9_AI_in_the_Pipeline.pdf) | Claude Code in CI/CD: AI review, failure explanation, PR quality check, release notes and hooks, in 20 annotated steps | **Optional follow-up** (45 minutes) |
 
 ## Before the workshop
 
@@ -84,6 +85,7 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 | 2:38 | **6.** Refactoring | Improve the structure without changing the behavior |
 | 3:03 | **7.** Verification and review | Decide whether the changes are safe to merge |
 | 3:31 | **8.** Consolidation and template lab | Build your own toolkit for Monday |
+| *Bonus* | **9.** AI in the pipeline (45 min, optional) | Claude Code in CI/CD: review, failure explanations, release notes and hooks |
 
 ## Save points
 
@@ -97,6 +99,7 @@ The [practice repository](https://github.com/datatweets/mobilitypay-api) uses gi
 | `m5-bugfix` | Rounding bug fixed | 40 | Module 6 |
 | `m6-refactor` | Payment logic restructured | 47 | Module 7 |
 | `m7-security` | Security issues fixed | 52 | Reference end state |
+| `m9-pipeline` | Bonus: Claude Code in CI/CD, release notes and hooks | 52 | Bonus Module 9 |
 
 ```bash
 git checkout -b my-branch <tag>   # start a local branch from a save point
