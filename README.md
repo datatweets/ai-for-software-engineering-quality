@@ -7,7 +7,7 @@
 ![Format](https://img.shields.io/badge/format-live%20online%20workshop-0F2A43)
 ![Duration](https://img.shields.io/badge/duration-4%20hours-148F8A)
 ![Tools](https://img.shields.io/badge/tools-Cursor%20%7C%20Claude%20Code-D9821E)
-![Materials](https://img.shields.io/badge/materials-7%20PDFs-5B6B7A)
+![Materials](https://img.shields.io/badge/materials-8%20PDFs-5B6B7A)
 ![Practice repo](https://img.shields.io/badge/practice%20repo-mobilitypay--api-1F2933)
 
 </div>
@@ -54,6 +54,7 @@ All materials are in the [`materials/`](materials/) folder. The numbers give a s
 | 04 | [**Playbooks**](materials/04_Playbooks.pdf) | A working agreement, seven step-by-step guides and a 13-item verification checklist | **After the workshop**, to apply the method to your own projects |
 | 05 | [**Fallback Diffs**](materials/05_Fallback_Diffs.pdf) | Every reference change between save points, with review questions | If you cannot run code, fall behind, or want to compare your solution |
 | 06 | [**Bonus Module 9: AI in the Pipeline**](materials/06_Bonus_Module_9_AI_in_the_Pipeline.pdf) | Claude Code in CI/CD: AI review, failure explanation, PR quality check, release notes and hooks, in 20 annotated steps | **Optional follow-up** (45 minutes) |
+| 07 | [**Workshop Slides**](materials/07_Workshop_Slides.pdf) | The slides shown in the session, without the exercise answers, plus an appendix of reference slides | To follow along live, or to revisit a module later |
 
 ## Before the workshop
 
